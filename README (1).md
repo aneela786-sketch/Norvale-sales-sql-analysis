@@ -1,6 +1,6 @@
 # Norvale Car Sales Performance Analysis (SQL)
 
-Norvale sold 1,530 cars for £45.16M in 2024–2025. The North earned the most, March and September were the peaks, and mid-range cars brought in nearly half the money.
+Norvale sold 1,530 cars for £45.16M in 2024–2025. The North earned the most, March and September were the peaks, and mid-range cars brought in nearly half the revenue.
 
 ## Goal
 Use SQL to find out how Norvale is performing and where it could do better.
