@@ -1,6 +1,6 @@
-# Norvale Car Sales Analysis (SQL)
+# Norvale Car Sales Performance Analysis (SQL)
 
-**In 30 seconds:** Norvale sold 1,530 cars for £45.16M in 2024–2025. The North earned the most, March and September were the peaks, and mid-range cars brought in nearly half the money.
+Norvale sold 1,530 cars for £45.16M in 2024–2025. The North earned the most, March and September were the peaks, and mid-range cars brought in nearly half the money.
 
 ## Goal
 Use SQL to find out how Norvale is performing and where it could do better.
@@ -9,7 +9,7 @@ Use SQL to find out how Norvale is performing and where it could do better.
 The `Sales` table has one row per car sold. It covers 1 January 2024 to 28 December 2025, with 4 regions and 8 models. There were no missing prices or stray spaces in Region. All work used a copy, `Norvale_Project`, so the original was not changed.
 
 ## Tools
-SQLite, DB Browser for SQLite and GitHub.
+SQLite, DB Browser for SQLite.
 
 ## Findings
 
