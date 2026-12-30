@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="700" height="236" font-family="Arial" font-size="16" fill="#1f2937">
-<rect width="700" height="236" fill="#fff"/>
-<rect width="700" height="40" fill="#dbeafe"/>
-<g font-weight="bold"><text x="20" y="26">Model</text><text x="340" y="26" text-anchor="end">Cars sold</text><text x="520" y="26" text-anchor="end">Revenue</text><text x="680" y="26" text-anchor="end">Avg price</text></g>
-<g><text x="20" y="68">Terra</text><text x="20" y="104">Summit</text><text x="20" y="140">Terra Hybrid</text><text x="20" y="176">Vela</text><text x="20" y="212">Arc</text></g>
-<g text-anchor="end"><text x="340" y="68">264</text><text x="340" y="104">174</text><text x="340" y="140">210</text><text x="340" y="176">194</text><text x="340" y="212">238</text><text x="520" y="68">£8,431,400</text><text x="520" y="104">£8,097,960</text><text x="520" y="140">£7,275,950</text><text x="520" y="176">£5,425,830</text><text x="520" y="212">£4,975,070</text><text x="680" y="68">£31,937</text><text x="680" y="104">£46,540</text><text x="680" y="140">£34,647</text><text x="680" y="176">£27,968</text><text x="680" y="212">£20,904</text></g>
-</svg>
