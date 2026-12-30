@@ -11,6 +11,13 @@ The `Sales` table has one row per car sold. It covers 1 January 2024 to 28 Decem
 ## Tools
 SQLite, DB Browser for SQLite.
 
+**SQL skills used:**
+- **Aggregate functions:** `COUNT`, `SUM`, `AVG`, `MIN`, `MAX`
+- **String function:** `TRIM`
+- **Date function:** `strftime`
+- **Numeric function:** `ROUND`
+- **Other:** `CASE`, `GROUP BY`, `ORDER BY`, `LIMIT`, `DISTINCT`
+
 ## Findings
 
 ### 1. Overall performance
